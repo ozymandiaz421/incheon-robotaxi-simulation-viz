@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <title>인천 로보택시 운영 시뮬레이션 시각화</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <style>
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      margin: 0;
+      color: #222;
+      background: #f6f7f9;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #111827;
+      color: white;
+      padding: 36px 44px;
+    }
+
+    header h1 {
+      margin: 0 0 8px 0;
+      font-size: 30px;
+    }
+
+    header p {
+      margin: 0;
+      color: #d1d5db;
+    }
+
+    main {
+      padding: 32px 44px 60px;
+      max-width: 1280px;
+      margin: 0 auto;
+    }
+
+    .summary {
+      background: white;
+      border: 1px solid #e5e7eb;
+      border-radius: 14px;
+      padding: 20px 24px;
+      margin-bottom: 28px;
+    }
+
+    .summary h2 {
+      margin-top: 0;
+      font-size: 22px;
+    }
+
+    .scenario-section {
+      margin-bottom: 30px;
+    }
+
+    .scenario-section h2 {
+      margin-bottom: 12px;
+      font-size: 24px;
+    }
+
+    .concept-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 14px;
+    }
+
+    .concept-card {
+      background: white;
+      border: 1px solid #e5e7eb;
+      border-radius: 14px;
+      padding: 18px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+    }
+
+    .concept-card h3 {
+      margin: 0 0 12px;
+      font-size: 18px;
+    }
+
+    .concept-card a {
+      display: inline-block;
+      margin: 4px 8px 4px 0;
+      padding: 7px 10px;
+      border-radius: 8px;
+      background: #eef2ff;
+      color: #1d4ed8;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 14px;
+    }
+
+    .concept-card a:hover {
+      background: #dbeafe;
+    }
+
+    .concept-h {
+      border: 2px solid #2563eb;
+      background: #f8fbff;
+    }
+
+    .note {
+      margin-top: 34px;
+      padding: 16px 20px;
+      background: #fff7ed;
+      border: 1px solid #fed7aa;
+      border-radius: 12px;
+      color: #7c2d12;
+      font-size: 14px;
+    }
+
+    footer {
+      text-align: center;
+      color: #6b7280;
+      font-size: 13px;
+      padding: 24px;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>인천 로보택시 운영 시뮬레이션 시각화</h1>
+    <p>A/B/C 컨셉 12개 + Hybrid V3 4개 시나리오 결과</p>
+  </header>
+
+  <main>
+    <div class="summary">
+      <h2>시각화 구성</h2>
+      <p>
+        본 페이지는 인천 로보택시 운영 시뮬레이션의 시나리오별 HTML 시각화 자료를 모아둔 웹 페이지입니다.
+        각 카드에서 KPI 대시보드와 차량 이동 시각화를 확인할 수 있습니다.
+      </p>
+      <ul>
+        <li><b>A</b>: 승객 우선 / 시장 효율</li>
+        <li><b>B</b>: 운영자 / 인프라 안정</li>
+        <li><b>C</b>: 공간 형평성 / 공공 가치</li>
+        <li><b>Hybrid V3</b>: A 기본 + 지역별 A/C 재배치 + S2 B Depot Guard</li>
+      </ul>
+    </div>
+
+    
+    <section class="scenario-section">
+      <h2>S0. 평상시</h2>
+      <div class="concept-grid">
+        
+        <div class="concept-card concept-a">
+          <h3>A 승객 우선</h3>
+          <a href="dashboards/S0_A_dashboard.html">대시보드</a>
+          <a href="trips/S0_A_smooth_day0.html">차량 이동</a>
+        </div>
+        
+        <div class="concept-card concept-b">
+          <h3>B 운영자/인프라 안정</h3>
+          <a href="dashboards/S0_B_dashboard.html">대시보드</a>
+          <a href="trips/S0_B_smooth_day0.html">차량 이동</a>
+        </div>
+        
+        <div class="concept-card concept-c">
+          <h3>C 공간 형평성</h3>
+          <a href="dashboards/S0_C_dashboard.html">대시보드</a>
+          <a href="trips/S0_C_smooth_day0.html">차량 이동</a>
+        </div>
+        
+        <div class="concept-card concept-h">
+          <h3>Hybrid V3 최종안</h3>
+          <a href="dashboards/S0_H_dashboard.html">대시보드</a>
+          <a href="trips/S0_H_smooth_day0.html">차량 이동</a>
+        </div>
+        
+      </div>
+    </section>
+    
+    <section class="scenario-section">
+      <h2>S1. 외곽 클러스터 동시 폭증</h2>
+      <div class="concept-grid">
+        
+        <div class="concept-card concept-a">
+          <h3>A 승객 우선</h3>
+          <a href="dashboards/S1_A_dashboard.html">대시보드</a>
+          <a href="trips/S1_A_smooth_day0.html">차량 이동</a>
+        </div>
+        
+        <div class="concept-card concept-b">
+          <h3>B 운영자/인프라 안정</h3>
+          <a href="dashboards/S1_B_dashboard.html">대시보드</a>
+          <a href="trips/S1_B_smooth_day0.html">차량 이동</a>
+        </div>
+        
+        <div class="concept-card concept-c">
+          <h3>C 공간 형평성</h3>
+          <a href="dashboards/S1_C_dashboard.html">대시보드</a>
+          <a href="trips/S1_C_smooth_day0.html">차량 이동</a>
+        </div>
+        
+        <div class="concept-card concept-h">
+          <h3>Hybrid V3 최종안</h3>
+          <a href="dashboards/S1_H_dashboard.html">대시보드</a>
+          <a href="trips/S1_H_smooth_day0.html">차량 이동</a>
+        </div>
+        
+      </div>
+    </section>
+    
+    <section class="scenario-section">
+      <h2>S2. 인프라 병목</h2>
+      <div class="concept-grid">
+        
+        <div class="concept-card concept-a">
+          <h3>A 승객 우선</h3>
+          <a href="dashboards/S2_A_dashboard.html">대시보드</a>
+          <a href="trips/S2_A_smooth_day0.html">차량 이동</a>
+        </div>
+        
+        <div class="concept-card concept-b">
+          <h3>B 운영자/인프라 안정</h3>
+          <a href="dashboards/S2_B_dashboard.html">대시보드</a>
+          <a href="trips/S2_B_smooth_day0.html">차량 이동</a>
+        </div>
+        
+        <div class="concept-card concept-c">
+          <h3>C 공간 형평성</h3>
+          <a href="dashboards/S2_C_dashboard.html">대시보드</a>
+          <a href="trips/S2_C_smooth_day0.html">차량 이동</a>
+        </div>
+        
+        <div class="concept-card concept-h">
+          <h3>Hybrid V3 최종안</h3>
+          <a href="dashboards/S2_H_dashboard.html">대시보드</a>
+          <a href="trips/S2_H_smooth_day0.html">차량 이동</a>
+        </div>
+        
+      </div>
+    </section>
+    
+    <section class="scenario-section">
+      <h2>S3. 심야 대중교통 사각지대</h2>
+      <div class="concept-grid">
+        
+        <div class="concept-card concept-a">
+          <h3>A 승객 우선</h3>
+          <a href="dashboards/S3_A_dashboard.html">대시보드</a>
+          <a href="trips/S3_A_smooth_day0.html">차량 이동</a>
+        </div>
+        
+        <div class="concept-card concept-b">
+          <h3>B 운영자/인프라 안정</h3>
+          <a href="dashboards/S3_B_dashboard.html">대시보드</a>
+          <a href="trips/S3_B_smooth_day0.html">차량 이동</a>
+        </div>
+        
+        <div class="concept-card concept-c">
+          <h3>C 공간 형평성</h3>
+          <a href="dashboards/S3_C_dashboard.html">대시보드</a>
+          <a href="trips/S3_C_smooth_day0.html">차량 이동</a>
+        </div>
+        
+        <div class="concept-card concept-h">
+          <h3>Hybrid V3 최종안</h3>
+          <a href="dashboards/S3_H_dashboard.html">대시보드</a>
+          <a href="trips/S3_H_smooth_day0.html">차량 이동</a>
+        </div>
+        
+      </div>
+    </section>
+    
+
+    <div class="note">
+      일부 HTML은 용량이 클 수 있으므로 모바일 환경에서는 로딩이 느릴 수 있습니다.
+      발표용 QR은 이 메인 페이지 URL로 연결하는 것을 권장합니다.
+    </div>
+  </main>
+
+  <footer>
+    전공종합설계 · 인천 로보택시 운영 시뮬레이션
+  </footer>
+</body>
+</html>
